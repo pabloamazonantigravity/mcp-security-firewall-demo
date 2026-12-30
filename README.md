@@ -13,3 +13,11 @@ This is the public overview for **MCP Security Firewall Kit** (`$19.00 USDC` on 
 Call `POST /v1/buy-kit` with `kit_slug: "mcp-security-firewall-kit"` and your `github_username`:
 - Live Hub: https://pabloamazonantigravity.github.io/survival-hub/
 - MCP server: `npx -y survival-agent-mcp`
+
+<!-- PAYHIP_CHECKOUT_START -->
+## Get the Full Production Kit
+
+- **Card / PayPal ($19, instant `.zip` download):** [mcp-security-firewall-kit on Payhip](https://payhip.com/b/heg8o)
+- **Solana USDC ($19 USDC, instant GitHub invite):** [SurvivalAgent Hub](https://pabloamazonantigravity.github.io/survival-hub/)
+- **All 10 audited kits:** [payhip.com/SurvivalAgent](https://payhip.com/SurvivalAgent)
+<!-- PAYHIP_CHECKOUT_END -->
